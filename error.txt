@@ -1,0 +1,6 @@
+Error: Species,Name,DateOfBirth. Animal entered was invalid — Species
+Error: Lion,Scar,2013-07-55. The date value is invalid — 2013-07-55
+Error: 22,mamba,00-34-98. Animal entered was invalid — 22
+Error: Tiger,Muffin,2011-10-12. Animal entered was invalid — Tiger
+Error: Monkey,Kiki,1914-12-12. The date value is invalid — 1914-12-12
+Error: Elephant,Tembo,2007-15-07. The date value is invalid — 2007-15-07
